@@ -1,0 +1,4 @@
+{"schemaVersion":1,"id":"emberfx","version":"1.0.0","name":"EmberFX","environment":"client",
+ "mixins":["emberfx.hand.json"],
+ "entrypoints":{"client":["emberfx.EmberFX"]},
+ "depends":{"minecraft":"1.21.11","fabric-api":"*"}}
